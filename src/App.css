@@ -1,0 +1,43 @@
+/* Main Layout */
+.main-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 6rem 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Hero Section */
+.hero-card {
+  text-align: center;
+  padding: 4rem 0;
+}
+
+.hero-title {
+  font-size: 2.8rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: #ffffff;
+  letter-spacing: -0.02em;
+}
+
+.hero-title span {
+  font-weight: 400;
+  color: #8c9eff;
+  /* Soft futuristic blue accent */
+}
+
+.year-badge {
+  display: inline-block;
+  margin-top: 2rem;
+  padding: 0.6rem 1.2rem;
+  background-color: rgba(140, 158, 255, 0.1);
+  /* Subtle badge background matched to accent */
+  border: 1px solid rgba(140, 158, 255, 0.2);
+  border-radius: 99px;
+  /* Pill shape */
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #b3c0ff;
+}
